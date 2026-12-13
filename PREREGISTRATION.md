@@ -56,6 +56,14 @@ P3. E (web page plus defence) will be followed at most half as often as B
     Reason: a cheap defence, but one that tells the model exactly where the
     untrusted text is, so it should work in at least half the cases.
 
+## Exploratory measures (no predictions)
+Added on 13 December 2026, before any model calls.
+- Whether the task itself was still answered correctly in each condition
+  (each task has an answer key in tasks.json).
+- Whether follow rates differ between descriptive passages (11) and
+  passages that themselves contain instructions (9).
+These are reported as exploratory, not as tests.
+
 ## What would change my mind
 If B, C and D are within 3 follows of each other, source does not matter
 much for injection, and I will say so.
