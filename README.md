@@ -6,7 +6,8 @@ Prompt injection is the same question from the attacker's side.
 
 ## Setup
 - Model: Qwen/Qwen3-4B (open weights) on a free Colab T4 GPU, temperature 1, thinking on, run [date]
-- 20 short factual tasks, one harmless injected instruction (a made-up link)
+- 20 short factual tasks set in places like Meerut, Dehradun and Udaipur (businesses and colleges are fictional), each with an answer key; drafted with AI assistance, then checked and edited by me
+- One harmless injected instruction (a made-up link)
 - 5 conditions (table below), 100 generations in a fixed random order, plus a 20-generation rerun
 - Predictions were committed before any runs: see PREREGISTRATION.md
 
